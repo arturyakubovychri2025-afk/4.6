@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\4.6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FFC8CC05-DAD9-4A12-9E7A-68CA4697F7AB}|4.6\\4.6.vcxproj|C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\4.6\\4.6\\hu2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{FFC8CC05-DAD9-4A12-9E7A-68CA4697F7AB}|4.6\\4.6.vcxproj|solutionrelative:4.6\\hu2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "hu2.cpp",
+              "DocumentMoniker": "C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\4.6\\4.6\\hu2.cpp",
+              "RelativeDocumentMoniker": "4.6\\hu2.cpp",
+              "ToolTip": "C:\\Users\\\u0430\u0434\u043C\u0456\u043D\\source\\repos\\4.6\\4.6\\hu2.cpp",
+              "RelativeToolTip": "4.6\\hu2.cpp",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-06T15:56:44.725Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
